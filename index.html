@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Muhammad Raahim | Car World</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto+Slab:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto Slab', serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0,0,0,0.5);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+        }
+
+        header h3 {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+        }
+
+        nav a {
+            margin-left: 25px;
+            color: #7ed6ff;
+            text-decoration: none;
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        section {
+            padding: 120px 40px 80px;
+            text-align: center;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        h1 {
+            font-size: 52px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 44px;
+            margin-bottom: 40px;
+            color: #7ed6ff;
+            letter-spacing: 2px;
+        }
+
+        .subheading {
+            font-size: 32px;
+            color: #4da6ff;
+            margin: 30px 0 20px;
+        }
+
+        .intro {
+            max-width: 750px;
+            margin: 0 auto 60px;
+            font-weight: 400;
+            font-size: 20px;
+            line-height: 1.7;
+            background: rgba(0,0,0,0.3);
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .cars {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 300px;
+            background: rgba(255,255,255,0.12);
+            padding: 20px;
+            border-radius: 16px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-family: 'Poppins', sans-serif;
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            font-family: 'Roboto Slab', serif;
+            font-size: 16px;
+            line-height: 1.5;
+            opacity: 0.9;
+        }
+
+        footer {
+            padding: 30px;
+            text-align: center;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h3>Muhammad Raahim</h3>
+    <nav>
+        <a href="#favorites">My Favorites</a>
+        <a href="#contact">Contact Me</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h1>Muhammad Raahim</h1>
+    <h2 class="subheading">My Introduction</h2>
+    <p class="intro">
+        I am Muhammad Raahim, currently studying at MAJU and deeply passionate about automobiles. This website showcases my top three car categories, featuring high-performance sports cars, innovative electric vehicles, and powerful pickup trucks. The project combines my enthusiasm for cars with my web development skills, creating a visually engaging experience for all automotive enthusiasts.
+    </p>
+
+    <h2 class="subheading">Top 3 Sedans in the World</h2>
+
+    <div class="cars">
+        <div class="card">
+            <img src="c:\Users\Shahroz\Desktop\C++ Codes\images\maxresdefault.jpg" alt="BMW M5">
+            <h3>BMW M5</h3>
+            <p>4.4L V8 • 617 HP • Luxury Sports Sedan</p>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\Shahroz\Desktop\C++ Codes\images\1 Audi R8 GT review.jpg" alt="Audi R8">
+            <h3>Audi R8</h3>
+            <p>5.2L V10 • 602 HP • Supercar</p>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\Shahroz\Desktop\C++ Codes\images\usnpx-2024mercedesamggt-angularfront-zd.webp" alt="Mercedes AMG GT">
+            <h3>Mercedes AMG GT</h3>
+            <p>4.0L V8 • 577 HP • Performance Coupe</p>
+        </div>
+    </div>
+</section>
+
+<section id="electric">
+    <h2>Moving Towards Electric World</h2>
+
+    <div class="cars">
+        <div class="card">
+            <img src="c:\Users\Shahroz\Desktop\C++ Codes\images\Tesla_Model_S_(Facelift_ab_04-2016)_(cropped).jpg" alt="Tesla Model S">
+            <h3>Tesla Model S</h3>
+            <p>Electric • 396 mile range • 0–60 in 3.1s</p>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\Shahroz\Desktop\C++ Codes\images\images.jpg" alt="Porsche Taycan">
+            <h3>Porsche Taycan</h3>
+            <p>Electric • 750 HP • Luxury EV</p>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\Shahroz\Desktop\C++ Codes\images\Audi etron GT 1_twjm12.webp" alt="Audi e-tron GT">
+            <h3>Audi e-tron GT</h3>
+            <p>Electric • 488 HP • Sport Sedan</p>
+        </div>
+    </div>
+</section>
+
+<section id="power">
+    <h2>POWER UP!</h2>
+
+    <div class="cars">
+        <div class="card">
+            <img src="c:\Users\Shahroz\Desktop\C++ Codes\images\2023-ford-f-150-raptor-r-03.jpg" alt="Ford F-150 Raptor">
+            <h3>Ford F-150 Raptor</h3>
+            <p>3.5L V6 • 450 HP • Off-Road Pickup</p>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\Shahroz\Desktop\C++ Codes\images\download.jpg" alt="RAM TRX">
+            <h3>RAM TRX</h3>
+            <p>6.2L V8 • 702 HP • Performance Truck</p>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\Shahroz\Desktop\C++ Codes\images\2022-toyota-tundra-hybrid-fuel-economy-estimates-ogi.webp" alt="Toyota Tundra">
+            <h3>Toyota Tundra</h3>
+            <p>3.5L V6 • 437 HP • Reliable Pickup</p>
+        </div>
+    </div>
+</section>
+
+<section id="favorites">
+    <h2>My Favorites in Pakistan</h2>
+    <p class="intro">
+        These are a few of my personal favorite cars available in Pakistan that inspire me. Each vehicle represents a combination of style, performance, and practicality. From reliable sedans to modern electric cars, these models showcase innovation and versatility.
+    </p>
+
+    <div class="cars">
+        <div class="card">
+            <img src="c:\Users\Shahroz\Desktop\C++ Codes\images\e5060beefa414f67f9ec13ea9b14fb14.jpg" alt="Honda Civic X">
+            <h3>Honda Civic X</h3>
+            <p>1.8L Turbo • 174 HP • Sedan • Comfortable & Efficient</p>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\Shahroz\Desktop\C++ Codes\images\352fb615-29f7-52c4-9e85-e07c2ef50000.avif" alt="Jaecco J7">
+            <h3>Jaecco J7</h3>
+            <p>1.8L • 342 HP • SUV • Stylish & Spacious</p>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\Shahroz\Desktop\C++ Codes\images\byd-shark-6-uae-2.jpg" alt="BYD Shark 6">
+            <h3>BYD Shark 6</h3>
+            <p>Electric • 430 HP • Eco-Friendly & Modern</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: raahim@gmail.com</p>
+</section>
+
+<footer>
+    © 2025 Muhammad Raahim
+</footer>
+
+</body>
+</html>
